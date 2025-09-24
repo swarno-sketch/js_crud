@@ -3,12 +3,50 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
+  <title>Simple CRUD App</title>
   <link href='/style.css' rel='stylesheet'>
 </head>
 <body>
   <h1>Hello, world!</h1>
   <button onclick="console.log('hello');">Press me</button>
+
+  <div class="container">
+    <div class="header">
+        <h1>📝 User Management System</h1>
+        <p>Simple CRUD operations with localStorage</p>
+    </div>
+
+    <div class="form-section">
+        <form id="userForm">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter full name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter email address" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter phone number" required>
+            </div>
+            <div class="btn-group">
+                <button type="submit" class="btn btn-primary" id="submitBtn">Add User</button>
+                <button type="button" class="btn btn-secondary" id="cancelBtn" style="display: none;">Cancel Edit</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="items-section">
+        <div class="items-header">
+            <h2>Users List</h2>
+            <button class="clear-btn" id="clearAllBtn">Clear All</button>
+        </div>
+        <div id="usersList"></div>
+    </div>
+</div>
+
+
   <script defer type="text/javascript" src="/main.js"></script>
 </body>
 </html>
